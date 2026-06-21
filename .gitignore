@@ -1,0 +1,28 @@
+# Скомпилированные файлы
+build/
+debug/
+release/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+Makefile
+Makefile.*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# База данных
+*.db
+*.sqlite
+
+# Временные файлы
+*.log
+*.tmp
+*.bak
